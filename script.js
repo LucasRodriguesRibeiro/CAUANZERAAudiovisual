@@ -12,7 +12,7 @@ const PORTFOLIO_CONFIG = {
   },
   featured: {
     title: 'Showreel — Cauanzera',
-    image: 'assets/moto-preview.png',
+    image: 'assets/video-preview.png',
     videoUrl: '', // Ex: 'assets/videos/showreel.mp4'
   },
   // Adicione aqui os vídeos 9:16 (mp4) ou imagens dos 5 projetos verticais:
